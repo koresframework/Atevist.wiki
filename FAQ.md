@@ -1,0 +1,3 @@
+## EventSysd is a Broker
+
+EventSysd could be used in Broker centralized setups or in Brokerless setups. In the first one, you need only to provide the _Address_ of the Broker (and of the replicas, if you don't want to rely on Broker-based discovery), and all events will be sent to the Broker and it will distribute the events, in the second case, just provide address of all clients which you want to broadcast events to. Or you could use _EventSysd broker_ as _client discovery_ to centralize address discovering.
