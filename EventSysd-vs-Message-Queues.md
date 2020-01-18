@@ -1,5 +1,3 @@
-# EventSysd vs Message queues
-
 **EventSysd** is an _event based platform_, everything is written on top of events, in other hand, Message queues (or Message Brokers), are _message based_. The key difference between both concepts is that **Events** _describes what happened_ or _what is happening_, and **Messages** are a form of communicating everything, even Events could be communicated through messages.
 
 So, looking at that, **EventSysd** are more specific for systems that want to communicate events that happens in their platform, such as changes, interactions, and events that needs to be propagated between services like: user updates, publications, and so on.
